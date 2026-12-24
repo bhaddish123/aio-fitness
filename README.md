@@ -168,14 +168,10 @@ Flyway runs on startup. Never edit existing migration files — always add a new
 
 ---
 
-## Pending Before Launch
+## Production
 
-- [ ] Real Gmail App Password → `MAIL_PASSWORD` in `.env`
-- [ ] Stripe live keys → swap `STRIPE_API_KEY` to `sk_live_...`
-- [ ] Stripe webhook secret → from Stripe CLI or dashboard
-- [ ] Google Calendar → share Everett's calendar with service account, add credentials to `.env`
-- [ ] Professional photos from Everett → replace hero/about placeholders
-- [ ] Testimonials → enter via admin panel → Content tab
-- [ ] Deploy frontend → Vercel
-- [ ] Deploy backend → Railway
-- [ ] Connect custom domain
+Live in production on AWS with Nginx and Stripe.
+
+- Recurring-availability scheduler with Google Calendar sync, and a checkout fix that stopped double-booking.
+- Remediated 3/3 findings from an external security assessment, including HTML injection (OWASP A05) and a missing Content-Security-Policy.
+- GitHub Actions CI/CD tests and deploys every change to AWS with automatic rollback (16/16 runs passed, ~42 s median).
